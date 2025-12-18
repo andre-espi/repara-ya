@@ -23,7 +23,7 @@
 * **Cálculo de Tarifas:** El precio es gestionado íntegramente por la lógica del backend de la app, estandarizando los cobros por tipo de servicio y tiempo estimado.
 
 ## 🏗️ Instalación y Uso
-1. Clona el repositorio: `git clone https://github.com/andre-espi/repara-ya.git`
+1. Clona el repositorio
 2. Abre el proyecto en **Android Studio**.
 3. Sincroniza los archivos de **Gradle**.
 4. Ejecuta en un emulador con API nivel 24 o superior.
